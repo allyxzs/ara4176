@@ -1,0 +1,33 @@
+{
+ "n": 4176,
+ "name": "Senior Pet Care Organizer",
+ "function": "Organizer for senior pet care with records, documents and shared responsibilities",
+ "palette": "#c4b5fd",
+ "layout": "grid",
+ "port": 41760,
+ "defaults": [
+  14.0,
+  5.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  9.0,
+  1.5,
+  14.0,
+  35.71
+ ],
+ "inputs": [
+  "Records to organize",
+  "Already organized",
+  "Organized per week",
+  "Weeks to finish"
+ ],
+ "outputs": [
+  "Records remaining",
+  "Needed per week",
+  "Projected organized",
+  "Organized so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 102 C28 78 18 58 18 40 a22 22 0 0 1 42-8 a22 22 0 0 1 42 8 c0 18-10 38-42 62Z\" fill=\"#c4b5fd\"/></svg>"
+}
