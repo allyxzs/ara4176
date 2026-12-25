@@ -1,0 +1,10 @@
+name: ara4176
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Senior Pet Care Organizer — Organizer for senior pet care with records, documents and shared responsibilities (ARA 4176, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4176:
+    main: src/main.cr
